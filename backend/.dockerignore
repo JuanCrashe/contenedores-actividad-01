@@ -1,0 +1,26 @@
+# Dependencias instaladas localmente.
+# Se reinstalan dentro del contenedor con npm install.
+node_modules
+
+# Logs de npm generados en caso de errores de instalación.
+npm-debug.log*
+
+# Directorio de control de versiones. No es necesario
+# dentro de la imagen, ya que añade peso innecesario.
+.git
+.gitignore
+
+# Archivos propios de Docker. No deben copiarse a sí mismos
+# dentro de la imagen.
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Archivos del IDE o editor de código.
+.vscode
+.idea
+*.swp
+*.swo
+
+# Archivo README, no necesario para la ejecución.
+README.md

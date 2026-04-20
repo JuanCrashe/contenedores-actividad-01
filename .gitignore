@@ -1,0 +1,24 @@
+# Dependencias de Node.js
+node_modules/
+
+# Build de React
+frontend/build/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Variables de entorno (si se crean en el futuro)
+.env
+.env.local
+.env.*.local
+
+# Configuración del IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
